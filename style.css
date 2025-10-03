@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-height: 100vh;
+    margin-top: 100px;
+   background-color:  hsl(216, 15%, 48%);
+}
+.container{
+    width: 350px;
+    background-color:  hsl(212, 45%, 89%);
+    height: 520px;
+    border: 2px solid  hsl(216, 15%, 48%);
+    border-radius: 15px;
+}
+.qr-code-img img{
+    width: 325px;
+    height: 300px;
+    border:2px solid  hsl(212, 45%, 89%) ;
+    border-radius: 15px;
+}
+.qr-code-img{
+    width: 350px;
+    height:330px;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.details-about-qrcode h1{
+    font-size: 28px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.details-about-qrcode p{
+    text-align: center;
+}
